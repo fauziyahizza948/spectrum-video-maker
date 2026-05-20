@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+.cache/
+.pytest_cache/
+.ruff_cache/
+*.spec
+projects/*.vlsproj.bak

@@ -1,0 +1,17 @@
+# Core runtime
+PyQt6>=6.6
+numpy>=1.26
+opencv-python>=4.8
+soundfile>=0.12
+psutil>=5.9
+pillow>=10.0
+
+# Audio analysis (optional but recommended)
+librosa>=0.10
+pydub>=0.25
+
+# AI inference (optional, used by engine.ai.*)
+# onnxruntime>=1.16
+
+# Build / packaging
+# pyinstaller>=6.2
