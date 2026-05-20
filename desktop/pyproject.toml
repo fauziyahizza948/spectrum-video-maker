@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-loop-studio"
+version = "0.1.0"
+description = "Professional AI-assisted seamless video looping studio (desktop)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Spectrum Video Maker" }]
+dependencies = [
+  "PyQt6>=6.6",
+  "numpy>=1.26",
+  "opencv-python>=4.8",
+  "soundfile>=0.12",
+  "psutil>=5.9",
+  "pillow>=10.0",
+]
+
+[project.optional-dependencies]
+audio = ["librosa>=0.10", "pydub>=0.25"]
+ai = ["onnxruntime>=1.16"]
+build = ["pyinstaller>=6.2"]
+dev = ["pytest>=7.4", "ruff>=0.4"]
+
+[project.scripts]
+video-loop-studio = "video_loop_studio.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"video_loop_studio" = ["resources/**/*"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501", "B008"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
