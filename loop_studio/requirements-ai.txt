@@ -1,0 +1,5 @@
+# Optional AI dependencies for enhancement / interpolation / upscale
+# Install: pip install -r requirements-ai.txt
+torch>=2.0
+torchvision>=0.15
+onnxruntime>=1.16
