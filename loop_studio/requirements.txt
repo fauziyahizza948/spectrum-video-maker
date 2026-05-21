@@ -1,0 +1,31 @@
+# Core GUI
+PyQt6>=6.6
+PyQt6-Qt6>=6.6
+
+# Numeric & image
+numpy>=1.24
+scipy>=1.10
+opencv-python>=4.8
+Pillow>=10.0
+imageio>=2.31
+imageio-ffmpeg>=0.4.9
+
+# Audio
+soundfile>=0.12
+pydub>=0.25
+librosa>=0.10
+
+# System & utilities
+psutil>=5.9
+requests>=2.31
+tqdm>=4.66
+platformdirs>=4.0
+
+# Optional AI (install separately if desired)
+# torch>=2.0
+# torchvision>=0.15
+# onnxruntime>=1.16
+
+# Dev
+pytest>=7.4
+ruff>=0.1.6

@@ -1,0 +1,6 @@
+"""``python -m loop_studio`` entry."""
+
+from .app import main
+
+if __name__ == "__main__":  # pragma: no cover
+    raise SystemExit(main())
